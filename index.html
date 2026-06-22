@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smit Kadivar — Full Stack Developer &amp; Software Engineer | Portfolio</title>
+  <meta name="description" content="Smit Kadivar — Full Stack Developer & Software Engineer specializing in React.js, TypeScript, Node.js, and NestJS. Building scalable, production-grade web applications, APIs, and automation platforms." />
+  <meta name="keywords" content="Smit Kadivar, Full Stack Developer, React.js, TypeScript, Node.js, NestJS, Portfolio, Web Developer" />
+  <meta name="author" content="Smit Kadivar" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Smit Kadivar — Full Stack Developer & Software Engineer" />
+  <meta property="og:description" content="Full Stack Developer & Software Engineer building scalable web applications, backend services, and automation platforms with React.js, TypeScript, Node.js & NestJS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Smit Kadivar — Full Stack Developer & Software Engineer" />
+  <meta name="twitter:description" content="Full Stack Developer & Software Engineer building scalable web applications, backend services, and automation platforms with React.js, TypeScript, Node.js & NestJS." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =============== NAVBAR =============== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#hero" class="nav-logo" aria-label="Smit Kadivar — Home">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">SK</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="#contact" class="nav-cta">Hire Me</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- =============== HERO =============== -->
+  <section class="hero section" id="hero">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span class="status-dot"></span>
+        Available for opportunities
+      </div>
+
+      <p class="hero-greeting reveal" style="transition-delay: 0.1s">Hello, I'm</p>
+
+      <h1 class="hero-name reveal" style="transition-delay: 0.2s">
+        Smit <span class="gradient-text">Kadivar</span>
+      </h1>
+
+      <p class="hero-title reveal" style="transition-delay: 0.3s">
+        <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+      </p>
+
+      <p class="hero-description reveal" style="transition-delay: 0.4s">
+        Software Engineer specializing in building scalable web applications, robust backend services, and end-to-end automation platforms. I architect production-grade solutions with <strong>React.js</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong> &amp; <strong>NestJS</strong> — turning complex business requirements into clean, performant, and maintainable code.
+      </p>
+
+      <div class="hero-actions reveal" style="transition-delay: 0.5s">
+        <a href="#contact" class="btn btn-primary" id="heroCta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Get in Touch
+        </a>
+        <a href="#" class="btn btn-secondary" id="downloadResume" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume
+        </a>
+      </div>
+
+      <div class="hero-stats reveal" style="transition-delay: 0.6s">
+        <div class="stat-item">
+          <div class="stat-number" data-count="1.5">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="10">0</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="8">0</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- =============== ABOUT =============== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Engineering software that <span class="gradient-text">scales</span></h2>
+        <p class="section-subtitle">I design, build, and ship production-grade applications — from frontend interfaces to backend infrastructure.</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image-card">
+            <div class="about-code-block">
+              <div class="code-line"><span class="line-number">01</span><span class="code-keyword">const</span> <span class="code-variable">developer</span> <span class="code-bracket">=</span> <span class="code-bracket">{</span></div>
+              <div class="code-line"><span class="line-number">02</span>&nbsp;&nbsp;<span class="code-property">name</span>: <span class="code-string">"Smit Kadivar"</span>,</div>
+              <div class="code-line"><span class="line-number">03</span>&nbsp;&nbsp;<span class="code-property">role</span>: <span class="code-string">"Software Engineer"</span>,</div>
+              <div class="code-line"><span class="line-number">04</span>&nbsp;&nbsp;<span class="code-property">location</span>: <span class="code-string">"Ahmedabad, India"</span>,</div>
+              <div class="code-line"><span class="line-number">05</span>&nbsp;&nbsp;<span class="code-property">education</span>: <span class="code-string">"B.Tech IT"</span>,</div>
+              <div class="code-line"><span class="line-number">06</span>&nbsp;&nbsp;<span class="code-property">stack</span>: <span class="code-bracket">[</span></div>
+              <div class="code-line"><span class="line-number">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"React.js"</span>, <span class="code-string">"TypeScript"</span>,</div>
+              <div class="code-line"><span class="line-number">08</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Node.js"</span>, <span class="code-string">"NestJS"</span>,</div>
+              <div class="code-line"><span class="line-number">09</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"PostgreSQL"</span>, <span class="code-string">"MongoDB"</span></div>
+              <div class="code-line"><span class="line-number">10</span>&nbsp;&nbsp;<span class="code-bracket">]</span>,</div>
+              <div class="code-line"><span class="line-number">11</span>&nbsp;&nbsp;<span class="code-property">passion</span>: <span class="code-string">"<span id="aboutTypedText">Scalable Systems</span>"</span></div>
+              <div class="code-line"><span class="line-number">12</span><span class="code-bracket">};</span></div>
+            </div>
+          </div>
+          <div class="about-floating-badge top-right">
+            <span class="badge-icon">🏆</span> Employee of the Month
+          </div>
+          <div class="about-floating-badge bottom-left">
+            <span class="badge-icon">💡</span> Hackathon Winner
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3>Full Stack Developer focused on building reliable, scalable software</h3>
+          <p>
+            I'm a Software Engineer with hands-on experience designing, developing, and deploying production web applications, browser extensions, and backend platforms. I specialize in architecting RESTful APIs, leading database migrations, and integrating enterprise services including Microsoft Graph, Google Ads, and Google Analytics.
+          </p>
+          <p>
+            From automation frameworks and analytics dashboards to AI-powered content pipelines, I consistently translate complex product requirements into clean, well-tested, and high-performance code — working cross-functionally with product, design, QA, and engineering teams to ship features that drive real business impact.
+          </p>
+
+          <div class="about-highlights stagger-children">
+            <div class="highlight-item">
+              <span class="highlight-icon">⚡</span> Full Stack Development
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🔗</span> API Design & Integration
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🎨</span> Pixel-Perfect UI
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🧪</span> E2E Testing
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== SKILLS =============== -->
+  <section class="section" id="skills" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">My <span class="gradient-text">tech stack</span></h2>
+        <p class="section-subtitle">Technologies and tools I use to bring products to life.</p>
+      </div>
+
+      <div class="skills-grid stagger-children">
+        <!-- Languages -->
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">Pixel-Perfect UI</span>
+            <span class="skill-tag">Chrome Extensions</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">NestJS</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">JWT / OAuth</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Testing -->
+        <div class="skill-card">
+          <div class="skill-icon">🧪</div>
+          <h3>Testing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Playwright</span>
+            <span class="skill-tag">E2E Testing</span>
+          </div>
+        </div>
+
+        <!-- Tools & APIs -->
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Tools & Integrations</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">MS Graph API</span>
+            <span class="skill-tag">Google Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== EXPERIENCE =============== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Where I've <span class="gradient-text">worked</span></h2>
+        <p class="section-subtitle">Building impactful products at scale in fast-paced environments.</p>
+      </div>
+
+      <div class="experience-layout reveal">
+        <div class="experience-card">
+          <div class="experience-header">
+            <div>
+              <h3 class="experience-role">Full Stack Developer</h3>
+              <p class="experience-company">Blobstation</p>
+            </div>
+            <div class="experience-meta">
+              <span class="experience-date">Jan 2025 – Present</span>
+              <p class="experience-location">📍 Ahmedabad, Gujarat</p>
+            </div>
+          </div>
+
+          <ul class="experience-list">
+            <li>Developed and maintained browser extension features for credential management, form detection, and autofill, enabling secure login workflows through a configurable, rule-based automation framework; validated reliability across hundreds of platforms using Playwright-based automated testing.</li>
+            <li>Designed and built scalable RESTful APIs and backend services with NestJS for a recruitment and HR management platform, supporting candidate tracking, job postings, hiring pipelines, and onboarding workflows.</li>
+            <li>Led the migration of application data from MongoDB to PostgreSQL, covering schema design, data transformation, validation, and performance-focused query optimization.</li>
+            <li>Integrated Microsoft Graph APIs for user provisioning, notifications, and workflow automation, and implemented RBAC and permission-driven workflows across platforms.</li>
+            <li>Built responsive front-end interfaces and reusable components with React.js and TypeScript, streamlining operations across recruitment, HR, and marketing platforms.</li>
+            <li>Developed a marketing automation platform integrating Google Ads and Google Analytics APIs, building analytics dashboards and automated data-synchronization pipelines.</li>
+            <li>Built web-scraping and AI-powered content generation tools, and delivered pixel-perfect marketing websites and landing pages with SEO-friendly, conversion-focused lead capture forms.</li>
+            <li>Partnered closely with product, design, QA, and engineering teams to gather requirements, troubleshoot production issues, and deliver new features through code reviews, testing, and deployment.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== PROJECTS =============== -->
+  <section class="section" id="projects" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Featured <span class="gradient-text">work</span></h2>
+        <p class="section-subtitle">Key projects I've contributed to and built end-to-end.</p>
+      </div>
+
+      <div class="projects-grid stagger-children">
+        <div class="project-card">
+          <div class="project-icon">🔐</div>
+          <h3>Browser Extension — Credential Manager</h3>
+          <p>Built a credential management browser extension with form detection, autofill, and secure single/multi-step login workflows using a configurable, rule-based automation framework. Validated across hundreds of platforms with Playwright E2E tests.</p>
+          <div class="project-tech">
+            <span>TypeScript</span>
+            <span>Chrome APIs</span>
+            <span>Playwright</span>
+            <span>React.js</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">👥</div>
+          <h3>Recruitment & HR Platform</h3>
+          <p>Designed and built a scalable HR management platform with candidate tracking, job postings, hiring pipelines, and onboarding workflows. Implemented RBAC, Microsoft Graph integration, and PostgreSQL migration from MongoDB.</p>
+          <div class="project-tech">
+            <span>NestJS</span>
+            <span>React.js</span>
+            <span>PostgreSQL</span>
+            <span>MS Graph</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📊</div>
+          <h3>Marketing Automation Platform</h3>
+          <p>Built a marketing platform integrating Google Ads and Analytics APIs with analytics dashboards and automated data-synchronization pipelines, centralizing campaign and landing-page performance reporting.</p>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>Google APIs</span>
+            <span>Charts</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🤖</div>
+          <h3>AI Content Generation Tools</h3>
+          <p>Developed web-scraping and AI-powered content generation tools for marketing, along with pixel-perfect websites and landing pages featuring reusable UI components and conversion-focused lead capture forms.</p>
+          <div class="project-tech">
+            <span>Node.js</span>
+            <span>AI/ML APIs</span>
+            <span>Web Scraping</span>
+            <span>SEO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== ACHIEVEMENTS =============== -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Recognition</p>
+        <h2 class="section-title">Achievements & <span class="gradient-text">Awards</span></h2>
+        <p class="section-subtitle">Recognized for performance, innovation, and team collaboration.</p>
+      </div>
+
+      <div class="achievements-grid stagger-children">
+        <div class="achievement-card">
+          <div class="achievement-icon">🏆</div>
+          <h3>Employee of the Month</h3>
+          <p>Recognized in November 2025 for consistent performance, ownership, and impactful contributions to product development at Blobstation.</p>
+          <span class="achievement-tag">November 2025</span>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">💡</div>
+          <h3>Company Hackathon Winner</h3>
+          <p>Awarded for delivering an innovative solution through effective collaboration and technical problem-solving during the company-wide hackathon.</p>
+          <span class="achievement-tag">Blobstation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== EDUCATION =============== -->
+  <section class="section" id="education" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Education</p>
+        <h2 class="section-title">Academic <span class="gradient-text">background</span></h2>
+      </div>
+
+      <div class="education-grid stagger-children">
+        <div class="education-card">
+          <p class="edu-degree">Bachelor of Technology (B.Tech) — Information Technology</p>
+          <p class="edu-institution">Devang Patel Institute of Advance Technology and Research</p>
+          <div class="edu-details">
+            <span class="edu-date">Sep 2022 – May 2025</span>
+            <span>📍 Anand, Gujarat</span>
+          </div>
+        </div>
+
+        <div class="education-card">
+          <p class="edu-degree">Diploma in Information Technology</p>
+          <p class="edu-institution">Lukhdhirji Engineering College</p>
+          <div class="edu-details">
+            <span class="edu-date">Jun 2019 – May 2022</span>
+            <span>📍 Morbi, Gujarat</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== CONTACT =============== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
+        <p class="section-subtitle">Have a project in mind or want to chat? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info reveal-left">
+          <h3>Get in touch</h3>
+          <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of something amazing. Feel free to reach out!</p>
+
+          <div class="contact-details">
+            <a href="mailto:connectwsmit@gmail.com" class="contact-item" id="contactEmail">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <div class="label">Email</div>
+                <div class="value">connectwsmit@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="tel:+916355616507" class="contact-item" id="contactPhone">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <div class="label">Phone</div>
+                <div class="value">+91 63556 16507</div>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/smit-kadivar" target="_blank" rel="noopener noreferrer" class="contact-item" id="contactLinkedin">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <div class="label">LinkedIn</div>
+                <div class="value">linkedin.com/in/smit-kadivar</div>
+              </div>
+            </a>
+
+            <div class="contact-item" id="contactLocation">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <div class="label">Location</div>
+                <div class="value">Ahmedabad, Gujarat, India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form reveal-right" id="contactForm">
+          <form id="contactFormEl" novalidate>
+            <div class="form-group">
+              <label for="formName">Your Name</label>
+              <input type="text" id="formName" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="formEmail">Your Email</label>
+              <input type="email" id="formEmail" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="formSubject">Subject</label>
+              <input type="text" id="formSubject" name="subject" placeholder="Project Discussion" />
+            </div>
+            <div class="form-group">
+              <label for="formMessage">Message</label>
+              <textarea id="formMessage" name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="formSubmitBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== FOOTER =============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-left">
+          <p>Designed & Built by <span>Smit Kadivar</span> &copy; <span id="currentYear"></span></p>
+        </div>
+        <div class="footer-socials">
+          <a href="mailto:connectwsmit@gmail.com" class="social-link" aria-label="Email" id="footerEmail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/smit-kadivar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" id="footerLinkedin">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" id="footerGithub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
